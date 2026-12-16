@@ -106,7 +106,7 @@ An end-to-end Data Engineering and Analytics platform with a Bronze, Silver, and
   <a href="https://stock-market-data-analytics.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-Open_App-FF4B4B?style=for-the-badge&logo=streamlit" alt="Live Demo"/></a>
 </p>
 
-### ☕ Roddy Coffee – Data Engineering & BI
+### ☕ Cafe-Data-Engineering-and-Business-Intelligence
 A data pipeline and Business Intelligence solution connecting POS data to PostgreSQL and Power BI.
 
 - Python, SQL, SQLite, Supabase
